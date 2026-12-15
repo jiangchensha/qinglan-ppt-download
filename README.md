@@ -1,5 +1,16 @@
 # GitHub Pages 静态下载页
 
+## 当前已上线
+- 下载入口：https://jiangchensha.github.io/qinglan-ppt-download/
+- 全套下载：https://jiangchensha.github.io/qinglan-ppt-download/full.html
+- 毕业答辩：https://jiangchensha.github.io/qinglan-ppt-download/graduation.html
+- 课程汇报：https://jiangchensha.github.io/qinglan-ppt-download/course.html
+- 社团招新：https://jiangchensha.github.io/qinglan-ppt-download/club.html
+- 学生会竞选：https://jiangchensha.github.io/qinglan-ppt-download/union.html
+- 单套列表：https://jiangchensha.github.io/qinglan-ppt-download/single.html
+- GitHub 仓库：https://github.com/jiangchensha/qinglan-ppt-download
+- 2026-12-15 已在中国联通网络直连验证：全部 7 个页面返回 200，5 个 ZIP 均可完整下载且 SHA-256 与本地原件一致；全套 549KB 约 2.6 秒。
+
 这是一个可直接放到 GitHub Pages 的纯静态 HTTPS 下载站，用来替代不稳定、被限速的免费隧道。
 
 ## 这个版本能做什么
